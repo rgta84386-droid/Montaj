@@ -1,0 +1,6 @@
+{
+  "name": "Asan Montaj",
+  "description": "Peşəkar mobil video montaj və süni intellekt (Whisper + Gemini) əsaslı ağıllı avtomatik altyazı tətbiqi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
